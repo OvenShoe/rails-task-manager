@@ -1,0 +1,5 @@
+<h1>Edit this task</h1>
+
+<%= render "form", form_url: task_path(@task), form_method: :patch, submit_label: "Update Task" %>
+
+<%= link_to "Back to task", task_path(@task) %>

@@ -1,0 +1,10 @@
+<h1><%= @task.title %></h1>
+
+<%= @task.details %><br>
+<label>
+  <input type='checkbox' <%= 'checked' if @task.completed %>>
+  This task is completed
+</label>
+<br>
+<%= link_to "Back to task list", "/tasks" %>
+<%= link_to "Edit task", edit_task_path(@task) %>
